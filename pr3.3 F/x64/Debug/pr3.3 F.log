@@ -1,0 +1,10 @@
+﻿  Account.cpp
+C:\Users\epicp\source\repos\pr3.3 F\pr3.3 F\Account.cpp(90,16): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+C:\Users\epicp\source\repos\pr3.3 F\pr3.3 F\Account.cpp(128,19): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+C:\Users\epicp\source\repos\pr3.3 F\pr3.3 F\Account.cpp(129,13): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Date.cpp
+C:\Users\epicp\source\repos\pr3.3 F\pr3.3 F\Date.cpp(89,17): warning C4018: '>': signed/unsigned mismatch
+  Object.cpp
+  Source.cpp
+  Generating Code...
+  pr3.3 F.vcxproj -> C:\Users\epicp\source\repos\pr3.3 F\x64\Debug\pr3.3 F.exe
